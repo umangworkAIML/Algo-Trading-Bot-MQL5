@@ -1,6 +1,6 @@
 //+------------------------------------------------------------------+
 //|                                     Algo_Trend_Scalper.mq5       |
-//|                                     Copyright 2025, Umang Khavda |
+//|                                     Copyright 2026, Umang Khavda |
 //|                             https://github.com/umangworkAIML     |
 //+------------------------------------------------------------------+
 #property copyright "Umang Khavda"
@@ -116,3 +116,4 @@ bool IsNewBar()
    return false;
   }
 //+------------------------------------------------------------------+
+
